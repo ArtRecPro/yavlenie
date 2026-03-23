@@ -315,6 +315,14 @@ footer{padding:52px 48px;border-top:1px solid var(--border);display:flex;align-i
 .footer-copy{font-size:12px;color:rgba(240,230,200,0.22);letter-spacing:0.06em;}
 .footer-badge{font-size:9px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:rgba(201,168,76,0.35);border:1px solid rgba(201,168,76,0.18);padding:6px 12px;}
 
+/* ─── FORMATS ASIDE ─── */
+.formats-aside{
+  margin-top:44px;padding:36px 40px;
+  background:rgba(12,9,5,0.72);
+  border:1px solid rgba(201,168,76,0.15);
+  border-left:3px solid var(--gold-dim);
+}
+
 /* RESPONSIVE — планшет */
 @media(max-width:900px){
   .hero-inner,.formats-grid,.genres-intro,.backstage-grid,.camera-grid,.book-section-grid,.names-header{grid-template-columns:1fr;}
@@ -332,6 +340,8 @@ footer{padding:52px 48px;border-top:1px solid var(--border);display:flex;align-i
   .formats-grid{grid-template-columns:1fr;}
   .format-card{padding:40px 32px;}
   .cta-contacts{gap:24px;}
+  .formats-aside{padding:28px 32px;margin-top:32px;}
+  .fc-body{font-size:14px;}
 }
 
 /* RESPONSIVE — телефон */
@@ -365,6 +375,11 @@ footer{padding:52px 48px;border-top:1px solid var(--border);display:flex;align-i
   .stage-item{padding:20px 0 20px 18px;}
   .book-section-grid{grid-template-columns:1fr;}
   .authors-row{flex-wrap:wrap;gap:8px;}
+  .formats-aside{padding:22px 20px;margin-top:28px;}
+  .formats-aside p{font-size:15px;}
+  .genres-desc{font-size:15px;}
+  .fc-title{font-size:22px;}
+  .cta-section .container{padding-top:0;padding-bottom:0;}
 }
 </style>
 </head>
@@ -412,31 +427,31 @@ footer{padding:52px 48px;border-top:1px solid var(--border);display:flex;align-i
 ══════════════════════════════════════════ -->
 <section id="formats" style="background:url('StageCraft-Hero-aspect-ratio-1920-1080.png') center/cover no-repeat;">
   <div class="container">
-    <div class="label reveal">Шоу в двух мирах</div>
     <div class="reveal">
-      <h2 class="section-title">Два формата.<br>Один <em>большой нерв.</em></h2>
+      <h2 class="section-title">Два формата.<br>Один <em>экран.</em></h2>
+      <p style="font-size:17px;line-height:1.8;color:var(--cream-dim);max-width:700px;margin-bottom:44px;">«Явление» существует в двух мирах одновременно — и граница между ними видна невооружённым глазом.</p>
     </div>
     <div class="formats-grid reveal d1">
       <!-- PHOTO: .format-card.studio — вставить фото студии -->
       <div class="format-card studio">
         <div class="fc-num">01</div>
-        <div class="fc-tag">Студия</div>
         <h3 class="fc-title">Студийная<br><em>съёмка</em></h3>
         <div class="fc-body">
-          <p>Ведущий. Жюри из трёх профессионалов индустрии. Живая аудитория.</p>
-          <p>Объявление участников, оценки, голосование. Напряжение, реакции, интрига результата — всё, что делает шоу шоу.</p>
+          <p>Ведущий, жюри из трёх профессионалов индустрии, живая аудитория. Объявление участников, оценки, голосование. Всё, что делает шоу шоу: напряжение, реакции, интрига результата.</p>
         </div>
       </div>
       <!-- PHOTO: .format-card.platform — вставить фото площадки -->
       <div class="format-card platform">
         <div class="fc-num" style="color:#a0b4ff;">02</div>
-        <div class="fc-tag">Площадка</div>
         <h3 class="fc-title" style="color:var(--cream);">Съёмочная<br><em style="color:#a0b4ff;">площадка</em></h3>
         <div class="fc-body">
-          <p>Декорации. LED-панели. Профессиональный свет. Несколько камер.</p>
-          <p>Участник и звезда-наставник играют сцену из произведения. <strong>По-настоящему. В кадре.</strong> Викторианский Лондон, советская коммуналка, постапокалиптический город.</p>
+          <p>Сюда зритель попадает через намеренный, выстроенный переход — как монтажный стык между реальностью и кино. Профессиональный свет, несколько камер, операторская работа. Декорации, костюмы, грим под эпоху и жанр. LED-панели создают фоны для общих планов — викторианский Лондон, советская коммуналка, постапокалиптический город, провинциальный трактир, офис будущего. Участник и звезда-наставник играют сцену из произведения. <strong>По-настоящему. В кадре.</strong></p>
         </div>
       </div>
+    </div>
+    <div class="formats-aside reveal d2">
+      <p style="font-size:17px;line-height:1.8;color:var(--cream-dim);margin-bottom:16px;">Переход из студии на площадку — не техническая склейка. Это драматургический момент: зритель буквально видит, как человек из зала шагает в другую реальность.</p>
+      <p style="font-size:17px;line-height:1.8;color:var(--gold);font-style:italic;margin:0;">Два формата не конкурируют — они усиливают друг друга.</p>
     </div>
   </div>
 </section>
@@ -452,6 +467,9 @@ footer{padding:52px 48px;border-top:1px solid var(--border);display:flex;align-i
         <h2 class="section-title">Каждый выпуск —<br><em>другой мир.</em></h2>
       </div>
       <div class="reveal d1">
+        <p class="genres-desc" style="margin-bottom:18px;">«Явление» не привязано к одному жанру, одной эпохе, одному типу истории. Это принципиальное решение.</p>
+        <p class="genres-desc" style="margin-bottom:18px;">В одном выпуске — комедия в декорациях провинциального трактира XIX века. В следующем — психологический триллер в духе нуара. Потом — фантастика, советская ретро-комедия, семейная сказка, криминальная драма 90-х.</p>
+        <p class="genres-desc" style="margin-bottom:18px;">Каждый жанр — это другое освещение, другая операторская работа, другая актёрская задача. И другой человек, которого мы впервые видим в кадре.</p>
         <p class="genres-desc">Жанровое разнообразие — это не разброс. Это механика удержания: зритель возвращается, потому что не знает, что будет в следующий раз. И не знает, кого увидит.</p>
       </div>
     </div>
@@ -525,7 +543,10 @@ footer{padding:52px 48px;border-top:1px solid var(--border);display:flex;align-i
           <div class="stage-item reveal d2">
             <div class="stage-num">— Закулисье</div>
             <div class="stage-title">Камера снимает всё</div>
-            <div class="stage-text">Первую читку текста. Провальный прогон. Момент растерянности. И момент, когда что-то вдруг <strong>встаёт на место</strong>. Закулисье — не дополнение к шоу. Это его двигатель.</div>
+            <div class="stage-text">Первую читку текста, провальный прогон, момент растерянности и момент, когда что-то вдруг <strong>встаёт на место</strong>. Закулисье — не дополнение к шоу. Это его двигатель.</div>
+          </div>
+          <div class="stage-item reveal d3">
+            <div class="stage-text" style="font-size:17px;font-style:italic;color:var(--gold);">Зритель следит не за перформансом. Зритель следит за человеком.</div>
           </div>
         </div>
       </div>
@@ -635,7 +656,7 @@ footer{padding:52px 48px;border-top:1px solid var(--border);display:flex;align-i
     <div class="cta-eyebrow reveal">Следующий шаг</div>
     <h2 class="cta-title reveal">Давайте<br><em>обсудим</em></h2>
     <p class="cta-sub reveal">
-      Пилотный сезон — <strong>8 выпусков.</strong> Концепция сформирована, формат готов к девелопменту. Ищем партнёра, для которого оригинальный контент — это стратегия, а не строчка в плане.
+      Пилотный сезон — <strong>8 выпусков.</strong> Концепция сформирована, формат готов к девелопменту. Ищем партнёра для оригинального контента.
     </p>
     <div class="cta-contacts reveal">
       <div class="cta-contact-item">
